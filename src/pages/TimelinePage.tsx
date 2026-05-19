@@ -1,0 +1,2 @@
+import { timelineEvents } from '../data/mockData';import TimelineView from '../components/TimelineView';
+export default function TimelinePage(){return <TimelineView option={{tooltip:{},dataZoom:[{type:'slider'}],xAxis:{type:'value',name:'ms'},yAxis:{type:'category',data:['scenario','process','io','abit','reclaim','refault','page_lifecycle']},series:[{type:'scatter',symbolSize:10,data:timelineEvents.map(e=>[e.ts,e.track])}]}}/>}
