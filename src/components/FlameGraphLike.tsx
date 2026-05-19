@@ -1,2 +1,5 @@
-import FlameGraphLikehart from './Chart';
-export default function C({option}:{option:any}){return <Chart option={option} style={{height:320}}/>}
+import Chart from './Chart';
+
+export default function FlameGraphLike({ option, height = 360 }: { option: any; height?: number }) {
+  return <Chart option={option} style={{ height }} notMerge lazyUpdate />;
+}
