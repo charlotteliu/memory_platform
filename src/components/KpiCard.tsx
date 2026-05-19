@@ -1,0 +1,1 @@
+export default function KpiCard({title,value,sub}:{title:string;value:string;sub?:string}){return <div className='bg-slate-900 p-3 rounded border border-slate-800'><div className='text-slate-400 text-xs'>{title}</div><div className='text-xl font-semibold'>{value}</div>{sub&&<div className='text-xs text-slate-500'>{sub}</div>}</div>}

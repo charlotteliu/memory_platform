@@ -1,0 +1,2 @@
+import { ReactNode } from 'react';import Sidebar from './Sidebar';import TopFilters from './TopFilters';import { FilterState } from '../types';
+export default function Layout({children,page,setPage,filters,setFilters}:{children:ReactNode;page:string;setPage:(p:string)=>void;filters:FilterState;setFilters:(f:FilterState)=>void}){return <div className='flex h-screen text-slate-100'><Sidebar page={page} setPage={setPage}/><div className='flex-1 flex flex-col'><TopFilters filters={filters} setFilters={setFilters}/><div className='p-4 overflow-auto'>{children}</div></div></div>}

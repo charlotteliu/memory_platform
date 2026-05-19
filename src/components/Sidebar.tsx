@@ -1,0 +1,2 @@
+const items=['Overview','Attribution','Timeline','File Drilldown','Diff Analysis','SQL Query','Recommendations'];
+export default function Sidebar({page,setPage}:{page:string;setPage:(p:string)=>void}){return <aside className='w-60 bg-slate-900 border-r border-slate-800 p-3'>{items.map(i=><div key={i} className={`p-2 rounded cursor-pointer mb-1 ${page===i?'bg-blue-600':'hover:bg-slate-800'}`} onClick={()=>setPage(i)}>{i}</div>)}</aside>}
